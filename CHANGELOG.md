@@ -4,6 +4,15 @@ Todas las novedades relevantes de la app se documentan en este archivo.
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/) y el
 proyecto usa [versionado semántico](https://semver.org/lang/es/).
 
+## [0.9.1] — 2026-11-02
+
+### Seguridad
+
+- Dependencias al día: **react-router 7** (corrige dos fallos de la 6), **vite 6** y **vitest 4**
+  (los fallos críticos eran de la herramienta de pruebas, no de la app). La app funciona igual: las
+  161 pruebas pasan y el recorrido por inicio, publicados, editor, imprimir y novedades da el mismo
+  resultado que con la versión anterior.
+
 ## [0.9.0] — 2026-09-21
 
 ### Añadido
