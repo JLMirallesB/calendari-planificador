@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Planificador de calendario escolar y académico para conservatorios de música y danza",
   "author": "José Luis Miralles (jlmirall.es)",
-  "license": "MIT",
+  "license": "AGPL-3.0-only",
   "scripts": {
     "dev": "vite",
     "prebuild": "node scripts/build-feeds.mjs",

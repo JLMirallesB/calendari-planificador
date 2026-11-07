@@ -46,6 +46,10 @@ export const ca: Dict = {
     contact: 'Contacte',
     maintainedBy: 'Manté aquest calendari: {name}',
     kofi: 'Convidar a una orxata ☕',
+    moreInfo: 'Més informació sobre aquest projecte',
+    codeLicense: 'Codi amb llicència',
+    contentLicense: 'continguts amb llicència',
+    source: 'codi font',
   },
   calendarBar: {
     label: 'Calendari',

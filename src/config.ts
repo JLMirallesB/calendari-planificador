@@ -31,13 +31,14 @@ export const AUTHOR = site.maintainer
 
 /**
  * Crédito del proyecto original. NO es configurable a propósito: viaja con el código a
- * cualquier fork, igual que el aviso de copyright de la licencia MIT.
+ * cualquier fork, igual que el aviso de copyright de la licencia.
  */
 export const ORIGIN = {
   project: 'Calendari',
-  author: 'José Luis Miralles',
+  author: 'José Luis Miralles Bono',
   site: 'https://jlmirall.es',
   kofi: 'https://ko-fi.com/miralles',
+  post: 'https://elpulpoenelvaso.jlmirall.es/?p=783',
 }
 
 /** ¿Este despliegue es el del autor original? Para no dar el mismo nombre dos veces en el pie. */

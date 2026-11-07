@@ -30,6 +30,26 @@ export default function Footer() {
         <a href={ORIGIN.kofi} target="_blank" rel="noreferrer">
           {t('footer.kofi')}
         </a>
+        <span className="sep">·</span>
+        <a href={ORIGIN.post} target="_blank" rel="noreferrer">
+          {t('footer.moreInfo')}
+        </a>
+      </div>
+      <div className="inner licencia">
+        <span>
+          {t('footer.codeLicense')}{' '}
+          <a href="https://www.gnu.org/licenses/agpl-3.0.html" rel="license noreferrer" target="_blank">
+            AGPL v3
+          </a>{' '}
+          · {t('footer.contentLicense')}{' '}
+          <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noreferrer" target="_blank">
+            CC BY-SA 4.0
+          </a>{' '}
+          ·{' '}
+          <a href={REPO_URL} target="_blank" rel="noreferrer">
+            {t('footer.source')}
+          </a>
+        </span>
       </div>
     </footer>
   )

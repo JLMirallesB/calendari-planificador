@@ -62,4 +62,4 @@ Si acabas escribiendo código, cuatro cosas que este proyecto se toma en serio:
 
 ## Licencia
 
-Al aportar código aceptas que se publique bajo la licencia **MIT** del proyecto.
+Al aportar código aceptas que se publique bajo las licencias del proyecto: **AGPL v3** para el código y **CC BY-SA 4.0** para los contenidos.

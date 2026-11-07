@@ -115,8 +115,17 @@ está explicado en [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Licencia
 
-Código bajo licencia **MIT** (ver [`LICENSE`](LICENSE)): úsalo, modifícalo y redistribúyelo,
-también en un fork para tu centro, conservando el aviso de copyright.
+© 2026 José Luis Miralles Bono ([jlmirall.es](https://jlmirall.es)) · joseluismirallesbono@gmail.com
+
+- **Código:** [GNU AGPL v3](LICENSE). Úsalo, modifícalo y redistribúyelo, también en un fork para tu
+  centro, conservando el aviso de copyright y publicando tus cambios con la misma licencia y con su
+  código fuente disponible (el enlace «Repositorio» del pie ya apunta a tu fork).
+- **Contenidos** (textos, guías, documentación): [CC BY-SA 4.0](LICENSE-CONTENIDOS).
+
+Hasta la versión publicada el 07-11-2026 el código se distribuía con licencia MIT; las copias
+obtenidas antes conservan esa licencia.
+
+Más información: [Calendari, un planificador de curso para conservatorios](https://elpulpoenelvaso.jlmirall.es/?p=783)
 
 El **nombre «Calendari» y el logotipo no se licencian**: son la identidad de este proyecto, no
 parte del código. Si publicas una versión modificada, ponle tu propio nombre y tu contacto en

@@ -45,6 +45,10 @@ export const es = {
     contact: 'Contacto',
     maintainedBy: 'Mantiene este calendario: {name}',
     kofi: 'Invitar a una orxata ☕',
+    moreInfo: 'Más información sobre este proyecto',
+    codeLicense: 'Código bajo licencia',
+    contentLicense: 'contenidos bajo',
+    source: 'código fuente',
   },
   calendarBar: {
     label: 'Calendario',
