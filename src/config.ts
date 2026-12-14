@@ -39,10 +39,18 @@ export const ORIGIN = {
   site: 'https://jlmirall.es',
   kofi: 'https://ko-fi.com/miralles',
   post: 'https://elpulpoenelvaso.jlmirall.es/?p=783',
+  repo: 'https://github.com/JLMirallesB/calendari-planificador',
 }
 
 /** ¿Este despliegue es el del autor original? Para no dar el mismo nombre dos veces en el pie. */
 export const IS_ORIGIN = AUTHOR.name === ORIGIN.author
+
+/**
+ * Dónde está el código que se puede leer: lo enlaza el pie. Los despliegues del autor original
+ * apuntan al repo público, porque uno de ellos sale de un repo privado y su REPO_URL no se abre
+ * para nadie más. En un fork es el suyo, que es el código que sirve (lo pide la AGPL).
+ */
+export const SOURCE_URL = IS_ORIGIN ? ORIGIN.repo : REPO_URL
 
 // Claves de localStorage, con el prefijo del despliegue. localStorage es por ORIGEN, no por ruta:
 // dos despliegues del mismo usuario en GitHub Pages (p. ej. la demo y el del centro) comparten

@@ -6,8 +6,11 @@ import {
   CEV_DATASET_BASE,
   GITHUB_REPO,
   GITHUB_USER,
+  IS_ORIGIN,
+  ORIGIN,
   PUBLIC_BASE_URL,
   REPO_URL,
+  SOURCE_URL,
 } from '../config'
 
 /** Configuración mínima válida, para probar la derivación sin depender de la real. */
@@ -68,5 +71,9 @@ describe('src/config.ts', () => {
     expect(PUBLIC_BASE_URL).toBe(s.publicBaseUrl)
     expect(REPO_URL).toBe(s.repoUrl)
     expect(CEV_DATASET_BASE).toBe(s.cev.datasetBase)
+  })
+
+  it('el código fuente del pie es el repo público del autor o, en un fork, el suyo', () => {
+    expect(SOURCE_URL).toBe(IS_ORIGIN ? ORIGIN.repo : REPO_URL)
   })
 })

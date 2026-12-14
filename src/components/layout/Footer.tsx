@@ -1,4 +1,4 @@
-import { AUTHOR, IS_ORIGIN, ORIGIN, REPO_URL } from '../../config'
+import { AUTHOR, IS_ORIGIN, ORIGIN, SOURCE_URL } from '../../config'
 import { useI18n } from '../../i18n'
 
 export default function Footer() {
@@ -21,7 +21,7 @@ export default function Footer() {
           </>
         )}
         <span className="sep">·</span>
-        <a href={REPO_URL} target="_blank" rel="noreferrer">
+        <a href={SOURCE_URL} target="_blank" rel="noreferrer">
           {t('footer.repo')}
         </a>
         <span className="sep">·</span>
@@ -46,7 +46,7 @@ export default function Footer() {
             CC BY-SA 4.0
           </a>{' '}
           ·{' '}
-          <a href={REPO_URL} target="_blank" rel="noreferrer">
+          <a href={SOURCE_URL} target="_blank" rel="noreferrer">
             {t('footer.source')}
           </a>
         </span>

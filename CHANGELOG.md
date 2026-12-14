@@ -4,6 +4,20 @@ Todas las novedades relevantes de la app se documentan en este archivo.
 El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/) y el
 proyecto usa [versionado semántico](https://semver.org/lang/es/).
 
+## [0.9.2] — 2026-12-14
+
+### Cambiado
+
+- **Licencia:** el código pasa de MIT a **AGPL v3** y los textos van con **CC BY-SA 4.0**, también en
+  el pie. Las copias obtenidas antes conservan la licencia MIT.
+- «Repositorio» y «código fuente», en el pie, llevan al repositorio público del proyecto; en un fork,
+  al del propio fork.
+
+### Seguridad
+
+- **Vite 6.4.6**, que corrige un fallo del servidor de desarrollo (CVE-2026-140097). La web publicada
+  no lo lleva.
+
 ## [0.9.1] — 2026-11-02
 
 ### Seguridad
